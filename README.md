@@ -92,7 +92,7 @@ Si Lev Manovich hagués d'escriure avui una nova versió d'*El software toma el 
 
 <p align="center">
   <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/deed.ca">
-    <img alt="Llicència Creative Commons" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" />
+    <img alt="Llicència Creative Commons" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" />
   </a><br />
   Aquesta obra està subjecta a una llicència de <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/deed.ca">Creative Commons Reconeixement-CompartirIgual 4.0 Internacional (CC BY-SA 4.0)</a>.
 </p>
