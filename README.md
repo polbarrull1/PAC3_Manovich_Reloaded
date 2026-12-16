@@ -21,9 +21,15 @@ En aquesta pràctica analitzo dos casos actuals a partir de les idees de Manovic
 
 Manovich (2013) diferencia entre el multimèdia tradicional, on text, imatge i so conviuen separats dins d'un mateix espai, i la **hibridació**, on aquests elements interactuen estructuralment fins a generar un llenguatge nou. En un editor convencional, els subtítols i la pista de vídeo van per lliure: si corregeixes una paraula del text, el vídeo no es mou ni un segon. A Descript passa exactament el contrari, perquè el text, la veu i la imatge funcionen com una sola cosa. Si selecciones una frase del guió i l'esborres, el programa talla automàticament aquell tros de vídeo i empalma el pla. Si mous un paràgraf a l'inici del document, reordenes l'estructura narrativa de tota la peça. A més, l'organització visual per escenes recorda força un editor de diapositives, integrant títols, plans recurs i gràfics sense sortir del mateix document.
 
+![Interfície d'edició basada en text de Descript](img/descript1.png)  
+*Interfície d'edició per text de Descript amb el guió transcrit, la vista prèvia del vídeo i l'assistent Underlord. Font: descript.com*
+
 ### Tècniques de programari i treball al núvol
 
 Aquest funcionament mostra molt bé la diferència que fa Manovich (2013) entre **tècniques específiques del mitjà** i **tècniques independents del mitjà**. En principi, cada tipus d'arxiu necessita operacions pròpies: no pots aplicar un filtre de color a una frase escrita ni posar una pista d'àudio en cursiva. Descript resol aquesta separació fent servir tècniques independents del mitjà, com la cerca de paraules, la transcripció amb intel·ligència artificial o accions tan bàsiques com tallar, copiar i enganxar, per connectar dades que abans estaven aïllades. A través d'eines d'IA incloses a la plataforma, com l'assistent [Underlord](https://www.descript.com/features), l'eliminació automàtica de falques verbals, la millora d'àudio Studio Sound, la correcció de mirada Eye Contact o la funció *Regenerate* (que permet reescriure una paraula i sintetitzar la veu i el moviment dels llavis), escriure i editar passen a ser gairebé el mateix gest. A més, com que tot corre al núvol, diversos autors hi poden editar alhora i fomentar la **remescla**, adaptant una sola gravació en clips verticals, traduccions o fragments per a xarxes en pocs minuts.
+
+![Funcions d'intel·ligència artificial de Descript](img/descript2.png)  
+*Eines d'edició assistida de Descript com Underlord i Regenerate integrades sobre el text i la línia de temps. Font: descript.com*
 
 ### Reflexió personal
 
@@ -33,6 +39,10 @@ Personalment, el que més em crida l'atenció de Descript és com canvia la mane
 
 - [Web oficial de Descript: edició de vídeo basada en text](https://www.descript.com/video-editing)
 - [Catàleg de funcionalitats de Descript (Underlord, Studio Sound i Regenerate)](https://www.descript.com/features)
+- [Guia pràctica en vídeo sobre l'edició de vídeo mitjançant text a Descript (2026)](https://www.youtube.com/watch?v=0HLEo3u6zIQ)
+
+[![Guia pràctica sobre l'edició de vídeo mitjançant text a Descript](https://img.youtube.com/vi/0HLEo3u6zIQ/maxresdefault.jpg)](https://www.youtube.com/watch?v=0HLEo3u6zIQ)  
+*Vídeo: guia pràctica sobre com funciona l'edició de vídeo a partir de text a Descript. Font: YouTube*
 
 ## Cas 2: The Pudding
 
@@ -44,9 +54,15 @@ Personalment, el que més em crida l'atenció de Descript és com canvia la mane
 
 A The Pudding es veu molt clarament el pas del multimèdia a la hibridació. En un reportatge digital convencional, el text, les fotos, les taules i els àudios estan col·locats un darrere l'altre i es consumeixen per separat: llegeixes un paràgraf, pares per mirar un gràfic i després continues llegint. Aquí, en canvi, el *scrollytelling* integra tots aquests elements dins d'una mateixa experiència contínua. En assajos com [What Makes an Album the Greatest of All Time?](https://pudding.cool/2024/03/greatest-music/) o [She Giggles, He Gallops](https://pudding.cool/2017/08/screen-direction), a mesura que baixes per la pàgina, les dades es reorganitzen davant dels teus ulls, els gràfics es transformen en temps real, el text apareix coordinat amb cada canvi visual i fins i tot pots explorar filtres o escoltar fragments d'àudio. El text no es limita a descriure la imatge des de fora, sinó que codi, dades, tipografia i moviment formen un llenguatge nou que seria impossible d'imprimir en paper.
 
+![Assaig interactiu What Makes an Album the Greatest of All Time de The Pudding](img/pudding1.png)  
+*Captura de l'assaig visual What Makes an Album the Greatest of All Time?, on el text flotant acompanya la visualització de dades en fer scroll. Font: pudding.cool*
+
 ### Tècniques de programari i codi obert
 
 Si ens fixem en com estan fets aquests assajos per dins, veiem una combinació constant entre tècniques específiques de cada mitjà i tècniques independents del mitjà. D'una banda, cada capa tira dels seus propis recursos: gràfics vectorials SVG, animacions CSS, composició tipogràfica o reproducció de so al navegador. De l'altra, la peça sencera funciona gràcies a tècniques independents del mitjà, com el filtratge i ordenació de taules de dades en format CSV o JSON, la detecció de la posició de l'*scroll* de l'usuari, el processament estadístic o l'anàlisi de textos, tot coordinat amb eines web com SvelteKit. A més, el projecte manté una aposta clara per la cultura oberta: publica les seves plantilles al seu [compte oficial de GitHub](https://github.com/the-pudding) i comparteix tots els conjunts de dades al [repositori públic de dades](https://github.com/the-pudding/data), facilitant que altres persones puguin revisar el mètode i remesclar la informació.
+
+![Gràfic comparatiu de verbs a She Giggles, He Gallops de The Pudding](img/pudding2.png)  
+*Gràfic de l'assaig She Giggles, He Gallops sobre l'ús diferenciat de verbs segons el gènere en guions de cinema. Font: pudding.cool*
 
 ### Reflexió personal
 
