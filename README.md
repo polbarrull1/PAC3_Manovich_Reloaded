@@ -33,3 +33,28 @@ Personalment, el que més em crida l'atenció de Descript és com canvia la mane
 
 - [Web oficial de Descript: edició de vídeo basada en text](https://www.descript.com/video-editing)
 - [Catàleg de funcionalitats de Descript (Underlord, Studio Sound i Regenerate)](https://www.descript.com/features)
+
+## Cas 2: The Pudding
+
+### Què és The Pudding i què remedia
+
+[The Pudding](https://pudding.cool/) és una publicació digital independent fundada per Matt Daniels dedicada a explicar temes de cultura contemporània a través d'assajos visuals. Si ho mirem des de la remediació descrita per Manovich (2013) i Adell Español (2024), el projecte agafa formats clàssics molt consolidats, com l'assaig escrit, el reportatge periodístic, la infografia impresa i el documental, i els adapta a la lògica del navegador web. En lloc de penjar un text llarg amb quatre gràfics estàtics entremig, basa tota la lectura en un gest que qualsevol usuari ja fa sense pensar-hi: baixar per la pantalla fent *scroll*. Això fa que la corba d'aprenentatge sigui pràcticament zero, ja que el lector controla el ritme de la història i de les animacions amb el mateix moviment que utilitza cada dia al mòbil o a l'ordinador.
+
+### Del multimèdia a la hibridació
+
+A The Pudding es veu molt clarament el pas del multimèdia a la hibridació. En un reportatge digital convencional, el text, les fotos, les taules i els àudios estan col·locats un darrere l'altre i es consumeixen per separat: llegeixes un paràgraf, pares per mirar un gràfic i després continues llegint. Aquí, en canvi, el *scrollytelling* integra tots aquests elements dins d'una mateixa experiència contínua. En assajos com [What Makes an Album the Greatest of All Time?](https://pudding.cool/2024/03/greatest-music/) o [She Giggles, He Gallops](https://pudding.cool/2017/08/screen-direction), a mesura que baixes per la pàgina, les dades es reorganitzen davant dels teus ulls, els gràfics es transformen en temps real, el text apareix coordinat amb cada canvi visual i fins i tot pots explorar filtres o escoltar fragments d'àudio. El text no es limita a descriure la imatge des de fora, sinó que codi, dades, tipografia i moviment formen un llenguatge nou que seria impossible d'imprimir en paper.
+
+### Tècniques de programari i codi obert
+
+Si ens fixem en com estan fets aquests assajos per dins, veiem una combinació constant entre tècniques específiques de cada mitjà i tècniques independents del mitjà. D'una banda, cada capa tira dels seus propis recursos: gràfics vectorials SVG, animacions CSS, composició tipogràfica o reproducció de so al navegador. De l'altra, la peça sencera funciona gràcies a tècniques independents del mitjà, com el filtratge i ordenació de taules de dades en format CSV o JSON, la detecció de la posició de l'*scroll* de l'usuari, el processament estadístic o l'anàlisi de textos, tot coordinat amb eines web com SvelteKit. A més, el projecte manté una aposta clara per la cultura oberta: publica les seves plantilles al seu [compte oficial de GitHub](https://github.com/the-pudding) i comparteix tots els conjunts de dades al [repositori públic de dades](https://github.com/the-pudding/data), facilitant que altres persones puguin revisar el mètode i remesclar la informació.
+
+### Reflexió personal
+
+Navegant pels assajos de The Pudding m'he adonat de la diferència enorme que hi ha entre llegir un article ple de xifres i interactuar-hi directament. Quan mirava el gràfic de *She Giggles, He Gallops* sobre els verbs associats a personatges femenins i masculins al cinema, el biaix es veia d'un sol cop d'ull, molt més clar que en una taula de percentatges. També valoro molt que obrin el codi i els fitxers CSV a GitHub: en un moment on costa fiar-se d'on surten moltes dades a internet, poder comprovar la font original i fins i tot reutilitzar-la dona molt més valor cultural i periodístic a la peça.
+
+### Recursos multimèdia
+
+- [Web oficial de The Pudding: assajos visuals](https://pudding.cool/)
+- [Assaig interactiu: What Makes an Album the Greatest of All Time? (2024)](https://pudding.cool/2024/03/greatest-music/)
+- [Assaig interactiu: She Giggles, He Gallops (2017)](https://pudding.cool/2017/08/screen-direction)
+- [Repositori oficial i dades obertes de The Pudding a GitHub](https://github.com/the-pudding)
