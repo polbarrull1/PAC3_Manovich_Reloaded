@@ -74,3 +74,30 @@ Navegant pels assajos de The Pudding m'he adonat de la diferència enorme que hi
 - [Assaig interactiu: What Makes an Album the Greatest of All Time? (2024)](https://pudding.cool/2024/03/greatest-music/)
 - [Assaig interactiu: She Giggles, He Gallops (2017)](https://pudding.cool/2017/08/screen-direction)
 - [Repositori oficial i dades obertes de The Pudding a GitHub](https://github.com/the-pudding)
+
+## Conclusió
+
+Posats de costat, Descript i The Pudding mostren dues cares complementàries de fins on ha arribat la hibridació del programari: el primer transforma la manera com produïm contingut audiovisual des del text i la intel·ligència artificial, mentre que el segon reinventa la lectura i la divulgació cultural combinant periodisme, dades i codi al navegador. En tots dos casos, el programari ja no imita mitjans antics dins d'un ordinador tancat, sinó que connecta formats diferents al núvol mitjançant tècniques independents del mitjà.
+
+Si Lev Manovich hagués d'escriure avui una nova versió d'*El software toma el mando*, costa imaginar que es quedés en un llibre en paper o en un PDF estàtic. Probablement apostaria per un format obert i viu, molt més a prop de la manera de treballar de The Pudding i de l'ecosistema de GitHub: escrit en Markdown, publicat amb llicències Creative Commons, amb exemples interactius que el lector pogués tocar en directe i amb el codi i les dades obertes perquè tothom les pogués revisar i ampliar.
+
+## Bibliografia
+
+- Adell Español, F. (2024). *Fonaments i evolució de la multimèdia*. Barcelona: Universitat Oberta de Catalunya (UOC).
+- Descript. (2026). *Features: Record, Edit, Refine, Share, Multiply*. Recuperat de https://www.descript.com/features
+- Manovich, L. (2013). *El software toma el mando*. Barcelona: Editorial UOC.
+- The Pudding. (2017). *She Giggles, He Gallops*. Recuperat de https://pudding.cool/2017/08/screen-direction
+- The Pudding. (2024). *What Makes an Album the Greatest of All Time?*. Recuperat de https://pudding.cool/2024/03/greatest-music/
+- The Pudding. (2026). *The Pudding: Visual Essays*. Recuperat de https://pudding.cool/
+- The Pudding. (2026). *The Pudding GitHub Repositories (Data & Open Source Tools)*. Recuperat de https://github.com/the-pudding
+
+*Nota sobre l'ús d'eines d'IA: S'ha utilitzat Gemini (Google, 2026) com a suport per a la correcció ortogràfica i d'estil del text, així com per a orientació puntual en l'estructura Markdown i la cerca de recursos.*
+
+---
+
+<p align="center">
+  <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/deed.ca">
+    <img alt="Llicència Creative Commons" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" />
+  </a><br />
+  Aquesta obra està subjecta a una llicència de <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/deed.ca">Creative Commons Reconeixement-CompartirIgual 4.0 Internacional (CC BY-SA 4.0)</a>.
+</p>
