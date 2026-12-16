@@ -35,15 +35,6 @@ Aquest funcionament mostra molt bé la diferència que fa Manovich (2013) entre 
 
 El que més em crida l'atenció de Descript és com canvia la manera de pensar el muntatge. Quan he editat vídeo amb programes tradicionals, sovint he perdut massa temps ajustant talls a la línia de temps en lloc de centrar-me en el missatge. En canvi, treballar directament sobre la transcripció fa que l'edició sigui molt més àgil i intuïtiva, gairebé com repassar uns apunts. També em fa pensar en fins a quin punt la intel·ligència artificial canvia la nostra relació amb allò que considerem una gravació real, sobretot amb eines com *Regenerate*, que permeten modificar el que algú ha dit sense tornar a encendre la càmera.
 
-### Recursos multimèdia
-
-- [Web oficial de Descript: edició de vídeo basada en text](https://www.descript.com/video-editing)
-- [Catàleg de funcionalitats de Descript (Underlord, Studio Sound i Regenerate)](https://www.descript.com/features)
-- [Guia pràctica en vídeo sobre l'edició de vídeo mitjançant text a Descript (2026)](https://www.youtube.com/watch?v=0HLEo3u6zIQ)
-
-[![Guia pràctica sobre l'edició de vídeo mitjançant text a Descript](https://img.youtube.com/vi/0HLEo3u6zIQ/maxresdefault.jpg)](https://www.youtube.com/watch?v=0HLEo3u6zIQ)  
-*Vídeo: guia pràctica sobre com funciona l'edició de vídeo a partir de text a Descript. Font: YouTube*
-
 ## Cas 2: The Pudding
 
 ### Què és The Pudding i què remedia
@@ -68,18 +59,21 @@ Si ens fixem en com estan fets aquests assajos per dins, veiem una combinació c
 
 Navegant pels assajos de The Pudding m'he adonat de la diferència enorme que hi ha entre llegir un article ple de xifres i interactuar-hi directament. Quan mirava el gràfic de *She Giggles, He Gallops* sobre els verbs associats a personatges femenins i masculins al cinema, el biaix es veia d'un sol cop d'ull, molt més clar que en una taula de percentatges. També valoro molt que obrin el codi i els fitxers CSV a GitHub: en un moment on costa fiar-se d'on surten moltes dades a internet, poder comprovar la font original i fins i tot reutilitzar-la dona molt més valor cultural i periodístic a la peça.
 
-### Recursos multimèdia
-
-- [Web oficial de The Pudding: assajos visuals](https://pudding.cool/)
-- [Assaig interactiu: What Makes an Album the Greatest of All Time? (2024)](https://pudding.cool/2024/03/greatest-music/)
-- [Assaig interactiu: She Giggles, He Gallops (2017)](https://pudding.cool/2017/08/screen-direction)
-- [Repositori oficial i dades obertes de The Pudding a GitHub](https://github.com/the-pudding)
-
 ## Conclusió
 
 Posats de costat, Descript i The Pudding mostren dues cares complementàries de fins on ha arribat la hibridació del programari: el primer transforma la manera com produïm contingut audiovisual des del text i la intel·ligència artificial, mentre que el segon reinventa la lectura i la divulgació cultural combinant periodisme, dades i codi al navegador. En tots dos casos, el programari ja no imita mitjans antics dins d'un ordinador tancat, sinó que connecta formats diferents al núvol mitjançant tècniques independents del mitjà.
 
 Si Lev Manovich hagués d'escriure avui una nova versió d'*El software toma el mando*, costa imaginar que es quedés en un llibre en paper o en un PDF estàtic. Probablement apostaria per un format obert i viu, molt més a prop de la manera de treballar de The Pudding i de l'ecosistema de GitHub: escrit en Markdown, publicat amb llicències Creative Commons, amb exemples interactius que el lector pogués tocar en directe i amb el codi i les dades obertes perquè tothom les pogués revisar i ampliar.
+
+## Recursos i enllaços
+
+- [Web oficial de Descript: edició de vídeo basada en text](https://www.descript.com/video-editing)
+- [Catàleg de funcionalitats de Descript (Underlord, Studio Sound i Regenerate)](https://www.descript.com/features)
+- [Vídeo: guia pràctica sobre l'edició de vídeo mitjançant text a Descript (YouTube)](https://www.youtube.com/watch?v=0HLEo3u6zIQ)
+- [Web oficial de The Pudding: assajos visuals](https://pudding.cool/)
+- [Assaig interactiu: What Makes an Album the Greatest of All Time? (2024)](https://pudding.cool/2024/03/greatest-music/)
+- [Assaig interactiu: She Giggles, He Gallops (2017)](https://pudding.cool/2017/08/screen-direction)
+- [Repositori oficial i dades obertes de The Pudding a GitHub](https://github.com/the-pudding)
 
 ## Bibliografia
 
