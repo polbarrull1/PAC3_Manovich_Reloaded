@@ -80,6 +80,7 @@ Si Lev Manovich hagués d'escriure avui una nova versió d'*El software toma el 
 - Adell Español, F. (2024). *Fonaments i evolució de la multimèdia*. Barcelona: Universitat Oberta de Catalunya (UOC).
 - Descript. (2026). *Features: Record, Edit, Refine, Share, Multiply*. Recuperat de https://www.descript.com/features
 - Descript. (2026). *Video Editing*. Recuperat de https://www.descript.com/video-editing
+- Google. (2026). *Gemini* [Model de llenguatge extens]. Recuperat de https://gemini.google.com/
 - Manovich, L. (2013). *El software toma el mando*. Barcelona: Editorial UOC.
 - The Pudding. (2017). *She Giggles, He Gallops*. Recuperat de https://pudding.cool/2017/08/screen-direction
 - The Pudding. (2024). *What Makes an Album the Greatest of All Time?*. Recuperat de https://pudding.cool/2024/03/greatest-music/
